@@ -1,0 +1,613 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="resulttb.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 199</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="resulttb.Multiline" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="resulttb.ScrollBars" type="System.Windows.Forms.ScrollBars, System.Windows.Forms">
+    <value>Vertical</value>
+  </data>
+  <data name="resulttb.Size" type="System.Drawing.Size, System.Drawing">
+    <value>398, 138</value>
+  </data>
+  <data name="resulttb.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;resulttb.Name" xml:space="preserve">
+    <value>resulttb</value>
+  </data>
+  <data name="&gt;&gt;resulttb.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;resulttb.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;resulttb.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="clearbtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>424, 199</value>
+  </data>
+  <data name="clearbtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 23</value>
+  </data>
+  <data name="clearbtn.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="clearbtn.Text" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="&gt;&gt;clearbtn.Name" xml:space="preserve">
+    <value>clearbtn</value>
+  </data>
+  <data name="&gt;&gt;clearbtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;clearbtn.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;clearbtn.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="shbtn.Location" type="System.Drawing.Point, System.Drawing">
+    <value>424, 307</value>
+  </data>
+  <data name="shbtn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 23</value>
+  </data>
+  <data name="shbtn.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="shbtn.Text" xml:space="preserve">
+    <value>Show</value>
+  </data>
+  <data name="&gt;&gt;shbtn.Name" xml:space="preserve">
+    <value>shbtn</value>
+  </data>
+  <data name="&gt;&gt;shbtn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;shbtn.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;shbtn.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="checkBox1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="checkBox1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>424, 61</value>
+  </data>
+  <data name="checkBox1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 16</value>
+  </data>
+  <data name="checkBox1.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="checkBox1.Text" xml:space="preserve">
+    <value>Monitoring</value>
+  </data>
+  <data name="&gt;&gt;checkBox1.Name" xml:space="preserve">
+    <value>checkBox1</value>
+  </data>
+  <data name="&gt;&gt;checkBox1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;checkBox1.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="checkBox2.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="checkBox2.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="checkBox2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="checkBox2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>424, 116</value>
+  </data>
+  <data name="checkBox2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>48, 16</value>
+  </data>
+  <data name="checkBox2.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="checkBox2.Text" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="&gt;&gt;checkBox2.Name" xml:space="preserve">
+    <value>checkBox2</value>
+  </data>
+  <data name="&gt;&gt;checkBox2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBox2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;checkBox2.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="timelb.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="timelb.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 350</value>
+  </data>
+  <data name="timelb.Size" type="System.Drawing.Size, System.Drawing">
+    <value>0, 12</value>
+  </data>
+  <data name="timelb.TabIndex" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
+  <data name="&gt;&gt;timelb.Name" xml:space="preserve">
+    <value>timelb</value>
+  </data>
+  <data name="&gt;&gt;timelb.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;timelb.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;timelb.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="label4.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label4.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>71, 81</value>
+  </data>
+  <data name="label4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>215, 12</value>
+  </data>
+  <data name="label4.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>millisecond rise and fall more than</value>
+  </data>
+  <data name="&gt;&gt;label4.Name" xml:space="preserve">
+    <value>label4</value>
+  </data>
+  <data name="&gt;&gt;label4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label4.Parent" xml:space="preserve">
+    <value>groupTime</value>
+  </data>
+  <data name="&gt;&gt;label4.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="comboBox1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>35, 32</value>
+  </data>
+  <data name="comboBox1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>120, 20</value>
+  </data>
+  <data name="comboBox1.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="&gt;&gt;comboBox1.Name" xml:space="preserve">
+    <value>comboBox1</value>
+  </data>
+  <data name="&gt;&gt;comboBox1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboBox1.Parent" xml:space="preserve">
+    <value>groupTime</value>
+  </data>
+  <data name="&gt;&gt;comboBox1.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="valuetb.Location" type="System.Drawing.Point, System.Drawing">
+    <value>289, 78</value>
+  </data>
+  <data name="valuetb.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 21</value>
+  </data>
+  <data name="valuetb.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;valuetb.Name" xml:space="preserve">
+    <value>valuetb</value>
+  </data>
+  <data name="&gt;&gt;valuetb.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;valuetb.Parent" xml:space="preserve">
+    <value>groupTime</value>
+  </data>
+  <data name="&gt;&gt;valuetb.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="comtimetb.Location" type="System.Drawing.Point, System.Drawing">
+    <value>34, 78</value>
+  </data>
+  <data name="comtimetb.Size" type="System.Drawing.Size, System.Drawing">
+    <value>33, 21</value>
+  </data>
+  <data name="comtimetb.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="comtimetb.Text" xml:space="preserve">
+    <value>100</value>
+  </data>
+  <data name="&gt;&gt;comtimetb.Name" xml:space="preserve">
+    <value>comtimetb</value>
+  </data>
+  <data name="&gt;&gt;comtimetb.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comtimetb.Parent" xml:space="preserve">
+    <value>groupTime</value>
+  </data>
+  <data name="&gt;&gt;comtimetb.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="label1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>36, 128</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>47, 12</value>
+  </data>
+  <data name="label1.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>price：</value>
+  </data>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
+  </data>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>groupTime</value>
+  </data>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="buymemtb.Location" type="System.Drawing.Point, System.Drawing">
+    <value>232, 31</value>
+  </data>
+  <data name="buymemtb.Size" type="System.Drawing.Size, System.Drawing">
+    <value>121, 21</value>
+  </data>
+  <data name="buymemtb.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;buymemtb.Name" xml:space="preserve">
+    <value>buymemtb</value>
+  </data>
+  <data name="&gt;&gt;buymemtb.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;buymemtb.Parent" xml:space="preserve">
+    <value>groupTime</value>
+  </data>
+  <data name="&gt;&gt;buymemtb.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="newpriceLB.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="newpriceLB.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="newpriceLB.Location" type="System.Drawing.Point, System.Drawing">
+    <value>96, 128</value>
+  </data>
+  <data name="newpriceLB.Size" type="System.Drawing.Size, System.Drawing">
+    <value>11, 12</value>
+  </data>
+  <data name="newpriceLB.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="newpriceLB.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;newpriceLB.Name" xml:space="preserve">
+    <value>newpriceLB</value>
+  </data>
+  <data name="&gt;&gt;newpriceLB.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;newpriceLB.Parent" xml:space="preserve">
+    <value>groupTime</value>
+  </data>
+  <data name="&gt;&gt;newpriceLB.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="label3.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label3.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>167, 35</value>
+  </data>
+  <data name="label3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>59, 12</value>
+  </data>
+  <data name="label3.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Address：</value>
+  </data>
+  <data name="&gt;&gt;label3.Name" xml:space="preserve">
+    <value>label3</value>
+  </data>
+  <data name="&gt;&gt;label3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label3.Parent" xml:space="preserve">
+    <value>groupTime</value>
+  </data>
+  <data name="&gt;&gt;label3.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="groupTime.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 25</value>
+  </data>
+  <data name="groupTime.Size" type="System.Drawing.Size, System.Drawing">
+    <value>398, 153</value>
+  </data>
+  <data name="groupTime.TabIndex" type="System.Int32, mscorlib">
+    <value>24</value>
+  </data>
+  <data name="groupTime.Text" xml:space="preserve">
+    <value>groupTime</value>
+  </data>
+  <data name="&gt;&gt;groupTime.Name" xml:space="preserve">
+    <value>groupTime</value>
+  </data>
+  <data name="&gt;&gt;groupTime.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupTime.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;groupTime.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 12</value>
+  </data>
+  <data name="$this.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>525, 388</value>
+  </data>
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAICAAAAEAIACoEAAAFgAAACgAAAAgAAAAQAAAAAEAIAAAAAAAABAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAA//fyAP/28gP/9/Ij//jza//486//+PPF//jzzP/488z/+PPM//jzzP/488z/+PPM//jzzP/4
+        88z/+PPM//jzzP/488z/+PPM//jzzP/488z/+PPM//jzzP/488z/+PPM//jzxv/487H/+PNv//fyJv/3
+        8gP/9/IAAAAAAP/48wD/+PIH//fzZv/489f/+PP3//jz///48///+PP///jz///48///+PP///jz///4
+        8///+PP///jz///48///+PP///jz///48///+PP///jz///48///+PP///jz///48///+PP///jz///4
+        8/j/+PPZ//jzcP/38gj/9/IA/vLvAf/482X/+PPz//jz///48///+PP///jz///48///+PP///jz///4
+        8///+PP///jz///48///+PP///jz///48///+PP///jz///48///+PP///jz///48///+PP///jz///4
+        8///+PP///jz///48///+PP1//jzc//28gL/9/Ml//jz1v/48///+PP///jz///48///+PP///jz///4
+        8///+PP///jz///48///+PP///jz///38v//8un//+7j///07f//+PP///jz///48///+PP///jz///4
+        8///+PP///jz///48///+PP///jz///48///+PPZ//fzJv/381n/+PP3//jz///48///+PP///jz///4
+        8///+PP///jz///48///+PP///jz///48///+PT///Lq//+xe///s3///+7j///49P//+PP///jz///4
+        8///+PP///jz///48///+PP///jz///48///+PP///jz///48/j/9/Ju//jzjP/48/7/+PP///jz///4
+        8///+PP///jz///48///+PP///jz///48///+PP///n1///38v//7N7//5pW//+hYf//6dr///Xu///3
+        8v//+PP///jz///48///+PP///jz///48///+PP///jz///48///+PP///jz///487D/+POv//jz///4
+        8///+PP///jz///48///+PP///jz///48///+PP///n0///y6f//2L7//7aF//+iYv//jD7//45B//+j
+        ZP//t4b//9a6///r3f//9e////jz///48///+PP///jz///48///+PP///jz///48///+PP///jzxf/4
+        873/+PP///jz///48///+PP///jz///48///+PP///jz///38v//2sH//6Vo//+PRP//kkj//5xY//+N
+        QP//j0P//5pV//+RR///kET//6Zq///Wuv//8Ob///fy///48///+PP///jz///48///+PP///jz///4
+        8///+PPM//jzvv/48///+PP///jz///48///+PP///jz///48///9e7//8ag//+RR///mVT//8un///m
+        1v//6tv//5xZ//+iY///5tb//+XT///Gn///lk7//5NJ///EnP//7eL///fx///48///+PP///jz///4
+        8///+PP///jz///488z/+PO+//jz///48///+PP///jz///48///+PP///bw///Fnv//jT///611///o
+        1///+fb///j0///o2P//mlX//6Bg///k0v//9Oz///fy///j0f//p2z//45B///Cmf//7+X///jy///4
+        8///+PP///jz///48///+PP///jzzP/4877/+PP///jz///48///+PP///jz///59f//2L7//49D//+s
+        dP//7+P///n2///p2v//uov//5tX//+KO///jD7//5xZ//+6i///4s////Tt///s3///qW7//5JH///V
+        uP//9O3///jz///48///+PP///jz///48///+PPM//jzvv/48///+PP///jz///48///+PT///Dl//+j
+        Zf//mlX//+bW///59f//3MT//51a//+INv//hzX//4g2//+HNP//hjT//4g4//+fXf//17z///Tt///l
+        0///lk///6dr///q3P//9/L///jz///48///+PP///jz///488z/+PO+//jz///48///+PP///jz///5
+        9f//17v//45C///Iov//+fT//+XT//+ZVP//hjT//4g3//6IN//shEb/6IxZ//uNQ///hzb//4c1//+d
+        Wv//4Mv///fx///Gn///kEX//9W5///28P//+PP///jz///48///+PP///jzzP/4877/+PP///jz///4
+        8///+PP///fx//+2hP//lU7//+XU///38f//toT//4c1//+IN///iDb/84U//1pluf9Yg+z/46SF//+H
+        NP//hzb//4g3//+3h///8un//+bU//+SSP//toX///Lq///49P//+PP///jz///48///+PPM//jzvv/4
+        8///+PP///jy///17v//6t3//5xZ//+jZP//697//+XU//+WT///hzX//4g3//yIOv/oh0//NF3Y/zp4
+        /v/ZqJj/+otC//2LPv//hzX//5xZ///k0v//693//51b//+iY///6dr///Lp///17v//+PP///jz///4
+        88z/+PO+//jz///49P//7+X//7J9//+hYP//jD3//5FH//+kZv//n13//4o7//+INf/jgkz/ZWq1/0lr
+        2P8vavP/L234/0Zy5v9ifdj/z6yp//6KPP//jD3//6Fg//+jZP//kET//45B//+hYv//s4D//+ve///4
+        8///+PP///jzzP/4877/+PP///j0///u4///qW///5pV//+LPP//jkL//5xY//+ZVP//iTr//4g1/9+B
+        UP9LYsb/M1zZ/y5o8v8ubfr/L2Pn/1Nszf/Xnon//4k5//+KO///mVP//5xZ//+OQf//jD7//5lU//+w
+        ev//8Ob///jz///48///+PPM//jzvv/48///+PP///fx///y6f//6dr//5tW//+iY///59f//+PQ//+V
+        TP//hzX//Yc4//OFQP/ggU//NFzW/zh3///Qo5n/9IU///6IN///hzX//5pV///k0v//693//59d//+h
+        Yf//6dn///Lq///38v//+PP///jz///488z/+PO+//jz///48///+PP///j0///28P//sn3//5dR///k
+        0v//9O3//7F7//+HNf//iDf//4g1//KFQf9LYcT/UXrn/+ege///hzT//4g2//+HNv//tYP///fx///o
+        2P//k0r//7SC///17///+PT///jz///48///+PP///jzzP/4877/+PP///jz///48///+PP///n1///T
+        tf//jkL//8ml///07f//4cz//5VN//+HNf//iDf//Yc4/96BUP/ghFT//Yo8//+INv//hjX//5pV///l
+        0///+fX//8uo//+PQ///1bj///j0///48///+PP///jz///48///+PPM//jzvv/48///+PP///jz///4
+        8///+PT//+3g//+dW///nVv//+PQ///28P//1bj//5VM//+HNf//hzX//4g1//+INf//hzX//4c1//+Z
+        VP//2sH///n1///p2v//mlX//6Jj///v5P//+PT///jz///48///+PP///jz///488z/+PO+//jz///4
+        8///+PP///jz///48///+PT//9Kz//+NQP//sHv//+rc///28P//4cz//7B7//+VTP//iTn//4o6//+W
+        Tv//toT//+XT///59f//8ef//7F7//+PRP//1bn///j0///48///+PP///jz///48///+PP///jzzP/4
+        877/+PP///jz///48///+PP///jz///48///9e7//76S//+MPv//sn7//+XT///17///9e7//+PQ//+Z
+        VP//nlz//+LO///38f//+vb//+vd//+xfP//jT///8KY///27///+PP///jz///48///+PP///jz///4
+        8///+PPM//jzvv/48///+PP///jz///48///+PP///jz///49P//8ur//7yP//+NQP//n17//8qn///l
+        1P//6dv//5xZ//+jZf//693//+rc///Kp///nFn//49D///Dmv//9O3///jz///48///+PP///jz///4
+        8///+PP///jz///488z/+PO9//jz///48///+PP///jz///48///+PP///jz///49P//9O3//9Cw//+b
+        WP//jkH//5hS//+jZf//jkL//5FH//+kZv//l1D//45B//+fX///1rr///bw///49P//+PP///jz///4
+        8///+PP///jz///48///+PP///jzzP/4867/+PP///jz///48///+PP///jz///48///+PP///jz///4
+        8///+PP//+zf///Ss///rnj//5pW//+LPP//jD3//5tX//+yfv//1bn//+7i///59P//+PP///jz///4
+        8///+PP///jz///48///+PP///jz///48///+PPF//jziv/48/7/+PP///jz///48///+PP///jz///4
+        8///+PP///jz///48///+fT///n1///27///6dr//5pV//+gX///59f///bw///59f//+PT///jz///4
+        8///+PP///jz///48///+PP///jz///48///+PP///jz///486//+PNY//jz9v/48///+PP///jz///4
+        8///+PP///jz///48///+PP///jz///48///+PP///j0///y6f//qGz//695///z6///+PP///jz///4
+        8///+PP///jz///48///+PP///jz///48///+PP///jz///48///+PP3//jza//38iL/+PPT//jz///4
+        8///+PP///jz///48///+PP///jz///48///+PP///jz///48///+PP///fx///t4f//7uP///jy///4
+        8///+PP///jz///48///+PP///jz///48///+PP///jz///48///+PP///jz///489b/9/Ij/vPuAP/3
+        813/+PPx//jz///48///+PP///jz///48///+PP///jz///48///+PP///jz///48///+PP///j0///4
+        9P//+PP///jz///48///+PP///jz///48///+PP///jz///48///+PP///jz///48///+PPz//jzZ//z
+        8QH/+PMA//jzB//4817/+PPU//jz9v/48/7/+PP///jz///48///+PP///jz///48///+PP///jz///4
+        8///+PP///jz///48///+PP///jz///48///+PP///jz///48///+PP///jz///48/7/+PP3//jz1//4
+        82X/+PMH//jzAAAAAAD/9/MA//fzA//38yL/9/NX//jyiv/4867/+PO9//jzvv/4877/+PO+//jzvv/4
+        877/+PO+//jzvv/4877/+PO+//jzvv/4877/+PO+//jzvv/4877/+PO+//jzvv/4873/+POv//jyjP/3
+        81n/9/Ml//byA//28gAAAAAAwAAAA4AAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAgAAAAcAAAAM=
+</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>qiexiantrade</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>Form1</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>
